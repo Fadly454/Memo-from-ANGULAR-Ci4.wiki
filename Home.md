@@ -1,4 +1,11 @@
 ## Membuat Memo Dari Angular & Ci4 yang di awali Dengan login form.
+ 
+
+Nama : Muhammad Rizky Fadly 
+Nim : (1800016149)
+Kelas : Tekweb Lanjut C
+
+
 
 Bagian Front End Angular Saya Akan Membuat 
 
